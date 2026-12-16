@@ -7,3 +7,59 @@ header { border-bottom: 2px solid black; }
 }
 .overskrift { text-align: center; }
 .under-overskrift { text-align: center; }
+
+.ebbe-list {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.ebbe-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.aqqa-content {
+  align-items: center;
+  display: flex;
+  gap: 3rem;
+  justify-content: space-between;
+  margin: 3rem auto;
+  max-width: 70rem;
+  padding: 0 1.5rem;
+}
+
+.info {
+  flex: 1;
+  text-align: left;
+}
+
+.bilde-info {
+  flex: 0 1 26rem;
+  margin: 0;
+  text-align: center;
+}
+
+.bilde-info img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+  width: 100%;
+}
+
+.bilde-info figcaption {
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 40rem) {
+  .aqqa-content {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .bilde-info {
+    align-self: center;
+    max-width: 26rem;
+    width: 100%;
+  }
+}
